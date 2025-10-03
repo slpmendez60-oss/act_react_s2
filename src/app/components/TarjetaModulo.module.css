@@ -1,0 +1,45 @@
+.tarjeta {
+  border: 1px solid #ccc;
+  padding: 16px;
+  border-radius: 12px;
+  transition: all 0.3s ease-in-out;
+}
+
+.tarjeta:hover {
+  transform: scale(1.05);
+}
+
+.encabezado {
+  margin-bottom: 8px;
+}
+
+.titulo {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.descripcion {
+  font-size: 14px;
+  color: #555;
+}
+
+.categoria {
+  font-size: 12px;
+  color: #999;
+}
+
+/* Variantes */
+.tarjetaPrimaria {
+  background-color: #e0f2fe;
+  border-color: #38bdf8;
+}
+
+.tarjetaSecundaria {
+  background-color: #f1f5f9;
+  border-color: #94a3b8;
+}
+
+.tarjetaExito {
+  background-color: #dcfce7;
+  border-color: #22c55e;
+}

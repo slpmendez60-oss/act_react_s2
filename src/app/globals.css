@@ -1,0 +1,22 @@
+.tarjeta-global {
+  border: 2px solid;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+  transition: transform 0.2s ease-in-out;
+}
+
+.tarjeta-global:hover {
+  transform: scale(1.05);
+}
+
+.titulo-global {
+  font-size: 20px;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.contenido-global {
+  color: #666;
+  line-height: 1.5;
+}
